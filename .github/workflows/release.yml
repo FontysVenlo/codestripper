@@ -127,7 +127,7 @@ jobs:
 
       # No cache: a release is built from a clean environment.
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           python-version: "3.12"
           enable-cache: false
@@ -166,7 +166,7 @@ jobs:
           path: dist/
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: false
 
@@ -174,7 +174,7 @@ jobs:
       # which uv publish uploads with it. Pinned to a commit: the action is
       # pre-1.0 and may change in breaking ways between releases.
       - name: Create attestations
-        uses: astral-sh/attest-action@39b6ce43875c196a579e31635b11aa2a2036384a # v0.0.7
+        uses: astral-sh/attest-action@feb3cb0c981e24ce823147a4d0027be06c8276d5 # v0.0.8
 
       - name: Publish
         run: uv publish --trusted-publishing always
